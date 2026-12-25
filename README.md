@@ -5,6 +5,8 @@
 [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://r7ai.xyz/kimchi/api/mcp)
 [![GHCR Multi-Arch](https://img.shields.io/badge/GHCR-amd64%20%7C%20arm64-334155)](https://github.com/R7lab/kimchi-radar/pkgs/container/kimchi-radar)
 [![Glama MCP Server](https://glama.ai/mcp/servers/R7lab/kimchi-radar/badges/score.svg)](https://glama.ai/mcp/servers/R7lab/kimchi-radar)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-kimchi-radar-8867a33d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-kimchi-radar-8867a33d)
+
 
 **Real-Time Korean Crypto Kimchi Premium (김치프리미엄 / 김프), Upbit/Bithumb/Coinone KRW Arbitrage Spreads, Live Upbit L2 Orderbook Slippage & Global Perpetual Funding Matrix — pure Python (`httpx`), zero API keys, CLI & MCP 2025-03-26 Server.**
 
