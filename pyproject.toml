@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kimchi-radar"
+version = "1.0.0"
+description = "Real-time Korean Crypto Kimchi Premium, Upbit/Bithumb/Coinone KRW spreads, L2 orderbook slippage & global perp funding — CLI & Zero-Key MCP Server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+]
+authors = [
+    { name = "R7Lab" }
+]
+keywords = [
+    "kimchi-premium",
+    "crypto",
+    "upbit",
+    "bithumb",
+    "coinone",
+    "arbitrage",
+    "funding-rates",
+    "korea",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "quant",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.scripts]
+kimchi-radar = "kimchi_radar:main"
+kimchi-radar-mcp = "kimchi_radar:main_stdio"
+
+[project.urls]
+Homepage = "https://r7ai.xyz/kimchi"
+Repository = "https://github.com/R7lab/kimchi-radar"
+Issues = "https://github.com/R7lab/kimchi-radar/issues"
+
+[tool.setuptools]
+py-modules = ["korea_kimchi_intel", "kimchi_radar"]

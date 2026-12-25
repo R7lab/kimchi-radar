@@ -1,0 +1,56 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/kimchi-radar",
+  "title": "Kimchi-Radar: Korea Crypto Kimchi Premium & Perp Funding",
+  "description": "Live Korea Crypto Kimchi Premium, Upbit/Bithumb/Coinone KRW spreads, L2 slippage & perp funding.",
+  "version": "1.0.0",
+  "websiteUrl": "https://r7ai.xyz/kimchi",
+  "repository": {
+    "url": "https://github.com/R7lab/kimchi-radar",
+    "source": "github",
+    "id": "1511709468"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/kimchi-radar:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/kimchi/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "freeTier": "Free zero-key remote MCP via https://r7ai.xyz/kimchi/api/mcp (30 calls/hr) or unlimited local Docker stdio",
+      "categories": [
+        "crypto",
+        "kimchi-premium",
+        "arbitrage",
+        "funding-rates",
+        "korea",
+        "market-data",
+        "quant"
+      ],
+      "tools": [
+        "get_kimchi_premium_snapshot: Live Korea Crypto Kimchi Premium across Upbit/Bithumb/Coinone KRW vs global USD spot at live Hana Bank FX with 24h volume & Upbit warning flags",
+        "get_krw_domestic_arb_and_orderbook: Intra-Korea Upbit/Bithumb/Coinone KRW arbitrage spreads or live Upbit top-15 L2 orderbook depth & simulated $10,000 USD slippage",
+        "get_perp_funding_basis_matrix: Join live Kimchi Premium with global perpetual futures funding rates across Binance, Bybit, OKX, Hyperliquid & Kraken Futures plus annualized carry APR"
+      ]
+    }
+  }
+}
