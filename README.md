@@ -69,6 +69,12 @@ Claude Desktop / Cursor MCP config:
 }
 ```
 
+### Try Online on Glama
+
+View the KIMCHI-Radar MCP server listing on [Glama (`R7lab/kimchi-radar`)](https://glama.ai/mcp/servers/R7lab/kimchi-radar) to:
+- Browse all 3 MCP tools, schemas, and the live quality score badge.
+- Test the server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
 ### MCP Tools
 
 1. **`get_kimchi_premium_snapshot`** — Live Kimchi Premium % across Upbit/Bithumb/Coinone KRW spot vs global USD spot converted at live Hana Bank FX, with 24h Upbit USD volume, `btc_kimchi_premium_pct`, `median_krw_kimchi_pct`, and Upbit market warning/caution flags. Supports optional `symbols` (up to 15), `sort_by` (`volume_usd`, `kimchi_premium_desc`, `kimchi_premium_asc`), `min_volume_usd_m`, and `max_items` (`1..30`).
