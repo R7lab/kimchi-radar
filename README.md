@@ -13,8 +13,8 @@
 - **Live Seoul Quant Terminal**: [https://r7ai.xyz/kimchi](https://r7ai.xyz/kimchi) *(refreshes every 30s across 300+ KRW pairs from Seoul)*
 - **Remote Streamable-HTTP MCP**: `https://r7ai.xyz/kimchi/api/mcp` *(Official MCP Registry: `io.github.R7lab/kimchi-radar`)*
 - **Docker Stdio MCP**: `docker run -i --rm ghcr.io/r7lab/kimchi-radar:latest`
-- **Pay-Per-Call x402 REST (`$0.01` Base/Polygon USDC)**: `https://r7ai.xyz/mcp/v1/korea-kimchi`
-- **Bulk 256MB Apify Actor (PPE)**: [apify.com/r7lab/korea-kimchi-perp-api](https://apify.com/r7lab/korea-kimchi-perp-api)
+- **Pay-Per-Call x402 v2 REST (`$0.01` Base/Polygon USDC)**: `POST https://r7ai.xyz/mcp/v1/korea-kimchi` ([x402scan listing](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902))
+- **LIVE Apify Store Actor (PPE, `$0.75/1K` items)**: [apify.com/r7lab/korea-kimchi-perp-api](https://apify.com/r7lab/korea-kimchi-perp-api) · 1-Click Tasks: [`upbit-bithumb-kimchi-premium`](https://apify.com/r7lab/korea-kimchi-perp-api/upbit-bithumb-kimchi-premium) · [`hyperliquid-okx-perp-funding-rates`](https://apify.com/r7lab/korea-kimchi-perp-api/hyperliquid-okx-perp-funding-rates) · [`korean-won-crypto-arbitrage-scanner`](https://apify.com/r7lab/korea-kimchi-perp-api/korean-won-crypto-arbitrage-scanner)
 
 ---
 
@@ -113,8 +113,9 @@ python3 kimchi_radar.py --stdio
 
 ## Bulk & Pay-Per-Call APIs
 
-- **x402 Micropayment REST (`$0.01` Base/Polygon USDC, zero signup)**: `POST https://r7ai.xyz/mcp/v1/korea-kimchi`
-- **Bulk 256MB Apify Actor (Pay-Per-Event)**: [https://apify.com/r7lab/korea-kimchi-perp-api](https://apify.com/r7lab/korea-kimchi-perp-api)
+- **LIVE Apify Store Actor (256MB Pay-Per-Event, `$0.75/1K` items)**: [https://apify.com/r7lab/korea-kimchi-perp-api](https://apify.com/r7lab/korea-kimchi-perp-api)
+  - **1-Click Public Apify Tasks**: [`upbit-bithumb-kimchi-premium`](https://apify.com/r7lab/korea-kimchi-perp-api/upbit-bithumb-kimchi-premium) · [`hyperliquid-okx-perp-funding-rates`](https://apify.com/r7lab/korea-kimchi-perp-api/hyperliquid-okx-perp-funding-rates) · [`korean-won-crypto-arbitrage-scanner`](https://apify.com/r7lab/korea-kimchi-perp-api/korean-won-crypto-arbitrage-scanner)
+- **x402 v2 Micropayment REST (`$0.01` Base/Polygon USDC, zero signup)**: `POST https://r7ai.xyz/mcp/v1/korea-kimchi` ([x402scan listing](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902))
 - **Live Web Terminal & Bilingual Coin Pages**: [https://r7ai.xyz/kimchi](https://r7ai.xyz/kimchi)
 
 ---
